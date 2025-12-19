@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide : Créer sa clé API OpenRouteService</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .step-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #2563eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .step-number {
+            background: #dbeafe;
+            color: #1e40af;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Hero Section -->
+    <header class="bg-white border-b border-slate-200 py-12 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-semibold mb-4">
+                Guide Débutant 2024
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 tracking-tight">
+                Obtenir sa clé <span class="gradient-text">OpenRouteService</span>
+            </h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                Apprenez à générer votre jeton API gratuitement pour intégrer des itinéraires, de l'isochronie et du géocodage dans vos projets.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto py-12 px-4">
+        
+        <!-- Call to Action Direct -->
+        <div class="bg-blue-600 rounded-2xl p-8 mb-16 text-white shadow-xl flex flex-col md:flex-row items-center justify-between">
+            <div class="mb-6 md:mb-0 md:mr-8">
+                <h2 class="text-2xl font-bold mb-2">Prêt à commencer ?</h2>
+                <p class="opacity-90 text-sm md:text-base">Cliquez sur ce bouton pour accéder directement au formulaire d'inscription officiel.</p>
+            </div>
+            <a href="https://account.heigit.org/signup" target="_blank" class="bg-white text-blue-600 px-8 py-4 rounded-xl font-bold hover:bg-blue-50 transition-colors shadow-lg flex items-center gap-2 whitespace-nowrap">
+                S'inscrire gratuitement
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                </svg>
+            </a>
+        </div>
+
+        <!-- Steps Section -->
+        <h2 class="text-2xl font-bold mb-8 flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+            </svg>
+            Les 4 étapes clés
+        </h2>
+
+        <div class="space-y-6">
+            <!-- Etape 1 -->
+            <div class="step-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex gap-6">
+                <div class="step-number">1</div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2">Inscription sur le portail</h3>
+                    <p class="text-slate-600 mb-4">Créez votre compte en utilisant votre e-mail ou votre compte GitHub. GitHub est souvent plus rapide car il évite de remplir manuellement les formulaires.</p>
+                    <div class="bg-amber-50 border-l-4 border-amber-400 p-3 text-sm text-amber-800">
+                        <strong>Astuce :</strong> Vérifiez votre dossier <strong>Spams</strong> si vous ne recevez pas l'e-mail de confirmation immédiatement.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Etape 2 -->
+            <div class="step-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex gap-6">
+                <div class="step-number">2</div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2">Accès au Dashboard</h3>
+                    <p class="text-slate-600">Une fois connecté, vous arrivez sur le tableau de bord (Dashboard). C'est votre centre de contrôle où vous pouvez voir vos clés existantes et votre consommation quotidienne.</p>
+                </div>
+            </div>
+
+            <!-- Etape 3 -->
+            <div class="step-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex gap-6">
+                <div class="step-number">3</div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2">Création du Token (Jeton)</h3>
+                    <p class="text-slate-600 mb-4">Dans la section "Tokens", remplissez les champs suivants :</p>
+                    <ul class="list-disc list-inside text-sm text-slate-700 space-y-1 ml-2">
+                        <li><strong>Token Type :</strong> Choisissez "Free" (Standard).</li>
+                        <li><strong>Token Name :</strong> Nommez-le (ex: "Test Application").</li>
+                    </ul>
+                    <button class="mt-4 bg-slate-800 text-white px-4 py-2 rounded-lg text-sm font-semibold cursor-default">
+                        Cliquez sur "Create Token"
+                    </button>
+                </div>
+            </div>
+
+            <!-- Etape 4 -->
+            <div class="step-card bg-white p-6 rounded-xl border border-slate-200 shadow-sm flex gap-6">
+                <div class="step-number">4</div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2">Copie de la clé</h3>
+                    <p class="text-slate-600">Votre clé apparaît dans la liste. Elle ressemble à une longue chaîne de caractères. Cliquez sur l'icône de copie.</p>
+                    <div class="mt-3 p-3 bg-slate-100 rounded-md font-mono text-xs text-slate-500 overflow-hidden text-ellipsis">
+                        5b3ce3597851110001cf6248... (exemple de clé)
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quotas Section -->
+        <section class="mt-16 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+            <div class="bg-slate-50 p-6 border-b border-slate-200">
+                <h3 class="font-bold text-xl">Quotas & Limites (Plan Gratuit)</h3>
+                <p class="text-sm text-slate-500">Parce qu'un développeur averti en vaut deux.</p>
+            </div>
+            <div class="p-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <span class="text-slate-600 font-medium">Itinéraires (Routing)</span>
+                            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded font-bold text-sm">2 000 / jour</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <span class="text-slate-600 font-medium">Isochrones</span>
+                            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded font-bold text-sm">500 / jour</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b pb-2">
+                            <span class="text-slate-600 font-medium">Géocodage</span>
+                            <span class="bg-green-100 text-green-700 px-2 py-0.5 rounded font-bold text-sm">1 000 / jour</span>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 p-4 rounded-xl">
+                        <h4 class="font-bold text-blue-800 text-sm mb-2 uppercase tracking-wider italic">Règle d'or de sécurité</h4>
+                        <p class="text-sm text-blue-700 leading-relaxed">
+                            Ne poussez jamais votre clé API sur un dépôt public (comme GitHub). Utilisez des variables d'environnement (`.env`) ou des fichiers de configuration ignorés pour protéger votre accès.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tooltester -->
+        <section id="tester" class="mt-12 bg-slate-900 text-white rounded-2xl p-8">
+            <h3 class="text-xl font-bold mb-4">Simulateur de validation</h3>
+            <p class="text-slate-400 text-sm mb-6">Une clé ORS valide fait généralement 64 caractères (hexadécimal).</p>
+            <div class="flex gap-4">
+                <input type="text" id="keyInput" placeholder="Collez votre clé ici pour tester le format..." class="flex-1 bg-slate-800 border border-slate-700 rounded-lg px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                <button onclick="checkKey()" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-bold text-sm transition-colors">Vérifier</button>
+            </div>
+            <p id="feedback" class="mt-4 text-sm font-medium hidden"></p>
+        </section>
+
+    </main>
+
+    <footer class="py-12 text-center text-slate-400 text-sm">
+        <p>&copy; 2024 - Guide d'apprentissage pour OpenRouteService</p>
+        <p class="mt-2 italic">Créé pour aider les débutants à cartographier le monde.</p>
+    </footer>
+
+    <script>
+        function checkKey() {
+            const input = document.getElementById('keyInput').value.trim();
+            const feedback = document.getElementById('feedback');
+            feedback.classList.remove('hidden', 'text-green-400', 'text-red-400', 'text-amber-400');
+            
+            if (input === "") {
+                feedback.innerText = "Veuillez entrer une clé.";
+                feedback.classList.add('text-amber-400');
+            } else if (input.length === 64) {
+                feedback.innerText = "✓ Format valide (64 caractères). Vous pouvez l'utiliser dans vos projets !";
+                feedback.classList.add('text-green-400');
+            } else {
+                feedback.innerText = "✗ Longueur incorrecte (" + input.length + " caractères). Une clé standard fait 64 caractères.";
+                feedback.classList.add('text-red-400');
+            }
+            feedback.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
